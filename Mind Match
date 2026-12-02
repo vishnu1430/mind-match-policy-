@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mind Match | Vishnu App World</title>
+  <style>
+    :root {
+      --bg: #0b0f1e;
+      --surface: #131a32;
+      --surface-alt: #192242;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --subtle: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --gold: #fbbf24;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6fb;
+        --surface: #ffffff;
+        --surface-alt: #f8fafc;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #4338ca;
+        --subtle: #475569;
+        --accent: #0284c7;
+        --accent-soft: rgba(2, 132, 199, 0.1);
+        --gold: #b45309;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-alt) 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      color: var(--subtle);
+      font-size: 0.98rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    .meta-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--subtle);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .meta-value {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .meta-value code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      color: var(--accent);
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toc-links a {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.22rem;
+      font-weight: 750;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--subtle);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--subtle);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .highlight-box {
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 0.94rem;
+      color: var(--subtle);
+    }
+
+    .highlight-box strong {
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--subtle);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      .hero,
+      section.card,
+      .toc {
+        padding: 20px 18px;
+      
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <span class="eyebrow">Privacy Policy</span>
+      <h1>Mind Match Privacy Policy</h1>
+      <p class="subtitle">
+        This Privacy Policy explains how <strong>Vishnu App World</strong> collects, uses, stores, and protects
+        information when you use the <strong>Mind Match</strong> Android application.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <span class="meta-label">Application Name</span>
+          <span class="meta-value">Mind Match</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">Vishnu App World</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Package Name</span>
+          <span class="meta-value"><code>com.aistudio.mindmatch.vkmqzp</code></span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 2, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of contents">
+      <div class="toc-title">Quick Navigation</div>
+      <div class="toc-links">
+        <a href="#overview">Overview</a>
+        <a href="#information-collected">Information We Collect</a>
+        <a href="#advertising">Advertising (AdMob)</a>
+        <a href="#how-we-use">How We Use Data</a>
+        <a href="#third-party">Third-Party Services</a>
+        <a href="#permissions">Permissions &amp; Device Features</a>
+        <a href="#retention-deletion">Data Retention &amp; Deletion</a>
+        <a href="#children">Children's Privacy</a>
+        <a href="#changes">Policy Updates</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </nav>
+
+    <section class="card" id="overview">
+      <h2><span class="num">1</span> Overview</h2>
+      <p>
+        <strong>Vishnu App World</strong> built <strong>Mind Match</strong> (package name
+        <code>com.aistudio.mindmatch.vkmqzp</code>) as a memory card matching puzzle game with optional cloud
+        progression, global leaderboards, local guest play, interactive 3D showcase scenes, and ad-supported features.
+      </p>
+      <p>
+        By installing or using Mind Match, you agree to the practices described in this Privacy Policy. If you do not
+        agree with this policy, please discontinue use of the app.
+      </p>
+    </section>
+
+    <section class="card" id="information-collected">
+      <h2><span class="num">2</span> Information We Collect</h2>
+
+      <h3>A. Account &amp; Authentication Information (Optional)</h3>
+      <p>
+        You can play Mind Match either in <strong>Guest Mode</strong> (without signing in) or by signing in to sync
+        your progress across devices:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Sign-In:</strong> When you choose to sign in with Google, Firebase Authentication receives your
+          Google Account user ID, display name, email address (managed within Firebase Authentication), and profile
+          photo URL (if available).
+        </li>
+        <li>
+          <strong>Phone Number Sign-In:</strong> When you choose mobile number verification, your phone number is used
+          solely by Firebase Authentication to deliver a one-time verification code (OTP) and secure your account via
+          Google Play Integrity / reCAPTCHA verification.
+        </li>
+        <li>
+          <strong>Guest Mode:</strong> When playing as a guest, no account credentials are created and your gameplay
+          data stays strictly on your device unless you later choose to link an account.
+        </li>
+      </ul>
+
+      <h3>B. Gameplay, Progression &amp; Leaderboard Data</h3>
+      <p>
+        To save your game progress and power features like rewards and leaderboards, Mind Match stores:
+      </p>
+      <ul>
+        <li>
+          <strong>Player Profile &amp; Stats:</strong> Display name, optional avatar URL, total score, highest level
+          reached, total stars, games played, games won, best combo streak, virtual coins, power-up counts (peek,
+          freeze, hint, time boost, auto-match), unlocked card backs, unlocked 3D diorama scenes, and daily reward
+          streak.
+        </li>
+        <li>
+          <strong>Level Progress &amp; Match History:</strong> Per-level stars, best scores, move counts, completion
+          times, and accuracy statistics.
+        </li>
+        <li>
+          <strong>App Preferences:</strong> Music, sound effects, volume levels, and haptic feedback toggles.
+        </li>
+        <li>
+          <strong>Global Leaderboard:</strong> If you are signed in, your display name, profile avatar URL (if any),
+          total score, highest level, total stars, and best combo are visible to other signed-in players on the global
+          leaderboard. Your email address and phone number are <strong>never</strong> published on the leaderboard.
+        </li>
+      </ul>
+
+      <h3>C. Advertising &amp; Technical Diagnostics</h3>
+      <p>
+        Our third-party advertising partner (Google AdMob) may automatically collect technical information such as your
+        Android Advertising ID, IP address (used for approximate region/country targeting and fraud prevention),
+        device model, OS version, app version, and ad interaction events (impressions, views, and clicks).
+      </p>
+    </section>
+
+    <section class="card" id="advertising">
+      <h2><span class="num">3</span> Advertising (Google AdMob)</h2>
+      <p>
+        Mind Match uses <strong>Google AdMob</strong> (Google Mobile Ads SDK) to display advertisements inside the app,
+        including:
+      </p>
+      <ul>
+        <li><strong>App Open Ads:</strong> Shown when launching the app or returning it to the foreground.</li>
+        <li>
+          <strong>Interstitial Ads:</strong> Shown when you trigger in-app message copy or share actions (such as
+          sharing your invite, match outcome, or leaderboard rank).
+        </li>
+      </ul>
+      <p>
+        Google AdMob and its advertising partners may use device identifiers (such as the Google Advertising ID) and
+        similar technologies to deliver, personalize, cap the frequency of, and measure ads. You can reset or limit ad
+        personalization anytime in your Android device settings under
+        <strong>Settings &rarr; Google &rarr; Ads</strong> (or <strong>Privacy &rarr; Ads</strong>).
+      </p>
+      <div class="highlight-box">
+        <strong>Learn more about Google's advertising practices:</strong>
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+          How Google uses information from sites or apps that use our services
+        </a>
+        &bull;
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
+          AdMob &amp; Google Play Data Disclosure
+        </a>
+      </div>
+    </section>
+
+    <section class="card" id="how-we-use">
+      <h2><span class="num">4</span> How We Use Your Information</h2>
+      <ul>
+        <li>To authenticate your account and sync your Mind Match progress across devices via Cloud Firestore.</li>
+        <li>To operate in-game progression, coins, power-ups, 3D scene unlocks, daily rewards, and global leaderboards.</li>
+        <li>To display App Open and Interstitial ads through Google AdMob so the game remains free to play.</li>
+        <li>To maintain app security, prevent abuse or leaderboard tampering, and diagnose technical issues.</li>
+      </ul>
+      <p>
+        <strong>Vishnu App World</strong> does not sell your personal contact details (such as your email address or phone
+        number) to third parties.
+      </p>
+    </section>
+
+    <section class="card" id="third-party">
+      <h2><span class="num">5</span> Third-Party Services</h2>
+      <p>
+        Mind Match integrates the following trusted Google services, each governed by its own privacy policy:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Firebase Authentication:</strong> Account sign-in via Google Sign-In and Phone Verification —
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>
+        </li>
+        <li>
+          <strong>Google Cloud Firestore:</strong> Encrypted cloud storage for player profiles, level progress, match
+          history, and leaderboard rankings —
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>
+        </li>
+        <li>
+          <strong>Google AdMob (Mobile Ads SDK):</strong> Ad delivery, measurement, and fraud prevention —
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        </li>
+        <li>
+          <strong>Google Play Services / Credential Manager:</strong> Sign-in credential handling and app integrity —
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2><span class="num">6</span> Permissions &amp; Device Features</h2>
+      <ul>
+        <li>
+          <strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong>
+          Required to sign in, sync game progress with Cloud Firestore, fetch global leaderboards, and load ads.
+        </li>
+        <li>
+          <strong>Advertising ID:</strong> Used strictly by Google Mobile Ads SDK for ad delivery and measurement.
+        </li>
+        <li>
+          <strong>Clipboard &amp; System Share (User-Initiated Only):</strong> When you tap Copy or Share, the app
+          writes your chosen invite or score message to the system clipboard or opens the Android share sheet. Mind Match
+          never reads your background clipboard history.
+        </li>
+      </ul>
+      <div class="highlight-box">
+        <strong>What we do NOT access:</strong> Mind Match does <strong>not</strong> request access to your camera,
+        microphone, precise GPS location, contacts, SMS inbox, or external photo/video storage.
+      </div>
+    </section>
+
+    <section class="card" id="retention-deletion">
+      <h2><span class="num">7</span> Data Security, Retention &amp; Deletion</h2>
+      <p>
+        All cloud communication between Mind Match and Firebase/AdMob is encrypted in transit using HTTPS/TLS. Cloud
+        Firestore records are protected by strict security rules so only you can modify your own profile, level saves,
+        and match history.
+      </p>
+      <ul>
+        <li>
+          <strong>Guest Data:</strong> Stored locally on your device. Exiting Guest Mode or uninstalling the app removes
+          local guest data.
+        </li>
+        <li>
+          <strong>Cloud Account Deletion:</strong> If you signed in with Google or a Phone Number and want your cloud
+          account and associated gameplay data (profile, level saves, match history, and leaderboard entry) permanently
+          deleted, please send a deletion request to
+          <a href="mailto:vishnusv998@gmail.com?subject=Mind%20Match%20Account%20Deletion%20Request">vishnusv998@gmail.com</a>
+          with your display name or registered account details. Verified requests are processed promptly.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="children">
+      <h2><span class="num">8</span> Children's Privacy</h2>
+      <p>
+        Mind Match is not directed toward children under the age of 13 (or the minimum age of digital consent in your
+        jurisdiction). We do not knowingly collect personally identifiable information from children under 13. If you
+        are a parent or guardian and believe your child has provided personal information through the app, please
+        contact us so we can delete that information immediately.
+      </p>
+    </section>
+
+    <section class="card" id="changes">
+      <h2><span class="num">9</span> Changes to This Privacy Policy</h2>
+      <p>
+        Vishnu App World may update this Privacy Policy from time to time to reflect app updates, new features, or legal
+        requirements. Any updates will be posted on this page with a revised Effective Date.
+      </p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2><span class="num">10</span> Contact Us</h2>
+      <p>
+        If you have any questions, privacy concerns, or data deletion requests regarding <strong>Mind Match</strong>,
+        please contact:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Vishnu App World</li>
+        <li><strong>App Name:</strong> Mind Match</li>
+        <li><strong>Package Name:</strong> <code>com.aistudio.mindmatch.vkmqzp</code></li>
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:vishnusv998@gmail.com">vishnusv998@gmail.com</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Vishnu App World. All rights reserved. &bull; Mind Match (<code>com.aistudio.mindmatch.vkmqzp</code>)
+    </footer>
+  </main>
+</body>
+</html>
